@@ -121,4 +121,4 @@
 
 1. **补跑 dots（已完成，2026-12-06）**：29 个剩余单题续跑完成（0 次 429）+ 11 个截断单题各重试一次（max_tokens=3000，0 次 429），47 个单题中 43 个通过，4 个（U3c_q8、U4c_q8、U4e_q15、U6c_q8）仍截断、交审计人工查。待核实问题共 14 项，见“核对覆盖”一节。
 2. **审计 → 修复 → 复审（已完成，2026-12-06）**：审计不通过、须修 17 项（AUDIT_REPORT.md）；修复 21 项全修（FIX_LOG.md，改源头重组装，0 token）；复审通过（REVIEW_REPORT.md）。三步走完，可以存放。
-3. **存放 + 推 GitHub（进行中，2026-12-06）**：已复制进本地存放包 `~/workspace/rural-help/release/F-语文自学练习册-下册/`（Markdown + PDF + 本批 README，md5 与源一致），顶层 README.md 与 STAGING_CHECKLIST.md 待更新，GitHub 推送待完成。
+3. **存放 + 推 GitHub（已完成，2026-12-06）**：已复制进本地存放包 `~/workspace/rural-help/release/F-语文自学练习册-下册/`（Markdown + PDF + 本批 README，md5 与源一致），顶层 README.md 与 STAGING_CHECKLIST.md 已更新（存放包现 19 批、189 个文件、PDF 合计 1,815 页）；3 个文件已推上 GitHub 仓库 https://github.com/xhr135/xinyi-kezuo/F-语文自学练习册-下册/，提交“F-语文自学练习册-下册”（b8b9a5f），仓库提交数 20→21 次。
